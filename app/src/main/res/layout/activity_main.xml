@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RunTrack - Monitor Deportivo"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvEstadoSensores"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Verificando disponibilidad de hardware..."
+            android:textSize="14sp"
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvAcelerometro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acelerómetro: esperando lecturas..."
+            android:textSize="16sp"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvGiroscopio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Giroscopio: esperando lecturas..."
+            android:textSize="16sp"
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvMetricasFiltro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Métricas de filtrado y batería..."
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:paddingBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnAlternarMonitoreo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pausar Monitoreo" />
+
+    </LinearLayout>
+</ScrollView>
